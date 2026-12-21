@@ -35,7 +35,7 @@
     "@typescript-eslint/parser": "^8.72.2",
     "@typescript/native": "npm:typescript@^7.0.2",
     "allure-commandline": "^2.46.2",
-    "allure-playwright": "^3.15.0",
+    "allure-playwright": "^3.16.0",
     "eslint": "^10.15.0",
     "eslint-config-prettier": "^10.1.9",
     "eslint-plugin-playwright": "^2.12.3",
