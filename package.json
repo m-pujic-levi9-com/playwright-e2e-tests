@@ -44,7 +44,7 @@
     "globals": "^17.15.1",
     "husky": "^9.1.7",
     "lint-staged": "^17.6.3",
-    "monocart-reporter": "^2.15.1",
+    "monocart-reporter": "^2.15.2",
     "prettier": "^3.10.3",
     "rimraf": "^6.1.6",
     "tsx": "^4.23.16",
